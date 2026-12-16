@@ -26,6 +26,7 @@ I’m **Shoaib Akhtar**, a Computer Science engineering student and freelance we
 | [Between Us](https://github.com/ShoaibWebStudio/between-us) | Personalized gift | [Open demo](https://shoaib-between-us-demo.netlify.app/) |
 | [AFTERHOURS](https://github.com/ShoaibWebStudio/afterhours) | Personalized gift | [Open demo](https://shoaib-afterhours-demo.netlify.app/) |
 | [RADIO US](https://github.com/ShoaibWebStudio/radio-us) | Personalized gift | [Open demo](https://shoaib-radio-us-demo.netlify.app/) |
+| [PLAYER TWO — Arcade Club](https://github.com/ShoaibWebStudio/player-two) | Personalized arcade gift · 3 games | [Play demo](https://shoaib-player-two-demo.netlify.app/) |
 
 #### Tools I work with
 
