@@ -1,43 +1,55 @@
 ![Shoaib Akhtar — Web developer and creative builder](assets/banner.svg)
 
-### I turn ideas into websites people can explore.
+I'm **Shoaib Akhtar**, a freelance web developer and Computer Science engineering student in India. I build websites for small businesses and interactive experiences for people who want to share a moment from miles apart.
 
-I’m **Shoaib Akhtar**, a Computer Science engineering student and freelance web developer based in India. I build business websites, full-stack applications and personalized digital experiences with thoughtful design and useful interactions.
+**[Visit my portfolio](https://shoaib-akhtar-webstudio.netlify.app/) · [Discuss a project](https://shoaib-akhtar-webstudio.netlify.app/#contact) · [Email me](mailto:shoaibakhtar86835@gmail.com)**
 
-**[Explore my portfolio](https://shoaib-akhtar-webstudio.netlify.app/)** · **[Discuss a project](https://shoaib-akhtar-webstudio.netlify.app/#contact)** · **[Email me](mailto:shoaibakhtar86835@gmail.com)**
+Select any screenshot to open the live project.
 
-#### What I build
+## Featured work
 
-- **Business websites** for salons, restaurants, architecture studios and local services.
-- **Personalized experiences** for birthdays, anniversaries, long-distance stories and thoughtful digital gifts.
-- **Full-stack applications** with practical interfaces, APIs and database workflows.
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://saath-listen.ahaankhan5425.workers.dev/"><img src="assets/saath.jpg" width="100%" alt="Open SAATH live demo"></a><br><strong>SAATH</strong><br>Listen to YouTube in sync, chat in a private room and revisit your shared music memories.<br><br><a href="https://saath-listen.ahaankhan5425.workers.dev/"><strong>Live demo ↗</strong></a></td>
+<td width="50%" valign="top"><a href="https://shoaib-akhtar-webstudio.netlify.app/"><img src="assets/portfolio.jpg" width="100%" alt="Open Shoaib Akhtar Studio live demo"></a><br><strong>Shoaib Akhtar Studio</strong><br>Explore my work, compare website packages and send a project enquiry.<br><br><a href="https://shoaib-akhtar-webstudio.netlify.app/"><strong>Live demo ↗</strong></a></td>
+</tr>
+</table>
 
-#### Explore the studio
+## Business websites
 
-| Project | Experience | Live website |
-| --- | --- | --- |
-| [Shoaib Akhtar — Portfolio](https://github.com/ShoaibWebStudio/shoaib-portfolio) | Portfolio | [Open demo](https://shoaib-akhtar-webstudio.netlify.app/) |
-| [ROUGE Hair Atelier](https://github.com/ShoaibWebStudio/rouge-salon) | Business website | [Open demo](https://shoaib-salon-demo.netlify.app/) |
-| [Ember & Grain](https://github.com/ShoaibWebStudio/ember-grain-restaurant) | Business website | [Open demo](https://shoaib-restaurant-demo.netlify.app/) |
-| [FORMA Spatial Studio](https://github.com/ShoaibWebStudio/forma-architecture) | Business website | [Open demo](https://shoaib-architecture-demo.netlify.app/) |
-| [Birthday Atelier](https://github.com/ShoaibWebStudio/birthday-atelier) | Personalized gift | [Open demo](https://shoaib-birthday-demo.netlify.app/) |
-| [Anniversary Atelier](https://github.com/ShoaibWebStudio/anniversary-atelier) | Personalized gift | [Open demo](https://shoaib-anniversary-demo.netlify.app/) |
-| [The Flower Atelier](https://github.com/ShoaibWebStudio/flower-atelier) | Personalized gift | [Open demo](https://shoaib-flowers-demo.netlify.app/) |
-| [Between Us](https://github.com/ShoaibWebStudio/between-us) | Personalized gift | [Open demo](https://shoaib-between-us-demo.netlify.app/) |
-| [AFTERHOURS](https://github.com/ShoaibWebStudio/afterhours) | Personalized gift | [Open demo](https://shoaib-afterhours-demo.netlify.app/) |
-| [RADIO US](https://github.com/ShoaibWebStudio/radio-us) | Personalized gift | [Open demo](https://shoaib-radio-us-demo.netlify.app/) |
-| [PLAYER TWO — Arcade Club](https://github.com/ShoaibWebStudio/player-two) | Personalized arcade gift · 3 games | [Play demo](https://shoaib-player-two-demo.netlify.app/) |
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://shoaib-salon-demo.netlify.app/"><img src="assets/salon.jpg" width="100%" alt="Open ROUGE Hair Atelier live demo"></a><br><strong>ROUGE Hair Atelier</strong><br>Browse salon services and find inspiration for your next look.<br><br><a href="https://shoaib-salon-demo.netlify.app/"><strong>Live demo ↗</strong></a></td>
+<td width="33%" valign="top"><a href="https://shoaib-restaurant-demo.netlify.app/"><img src="assets/restaurant.jpg" width="100%" alt="Open Ember &amp; Grain live demo"></a><br><strong>Ember &amp; Grain</strong><br>Explore a wood-fired menu and take a look inside the restaurant.<br><br><a href="https://shoaib-restaurant-demo.netlify.app/"><strong>Live demo ↗</strong></a></td>
+<td width="33%" valign="top"><a href="https://shoaib-architecture-demo.netlify.app/"><img src="assets/architecture.jpg" width="100%" alt="Open FORMA Spatial Studio live demo"></a><br><strong>FORMA Spatial Studio</strong><br>Walk through interiors room by room in an interactive gallery.<br><br><a href="https://shoaib-architecture-demo.netlify.app/"><strong>Live demo ↗</strong></a></td>
+</tr>
+</table>
 
-#### Tools I work with
+## Shared experiences
 
-React · TypeScript · JavaScript · HTML · CSS · Python · FastAPI · Flask · PostgreSQL · Git
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://shoaib-between-us-demo.netlify.app/"><img src="assets/between-us.jpg" width="100%" alt="Open Between Us live demo"></a><br><strong>Between Us</strong><br>Follow two city clocks, a shared timeline and the countdown to the next visit.<br><br><a href="https://shoaib-between-us-demo.netlify.app/"><strong>Live demo ↗</strong></a></td>
+<td width="50%" valign="top"><a href="https://shoaib-player-two-demo.netlify.app/"><img src="assets/player-two.jpg" width="100%" alt="Open PLAYER TWO live demo"></a><br><strong>PLAYER TWO</strong><br>Challenge your partner to a round of memory match in a retro arcade.<br><br><a href="https://shoaib-player-two-demo.netlify.app/"><strong>Live demo ↗</strong></a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://shoaib-radio-us-demo.netlify.app/"><img src="assets/radio-us.jpg" width="100%" alt="Open Radio Us live demo"></a><br><strong>Radio Us</strong><br>Tune into a personal radio station built around songs for two.<br><br><a href="https://shoaib-radio-us-demo.netlify.app/"><strong>Live demo ↗</strong></a></td>
+<td width="50%" valign="top"><a href="https://shoaib-afterhours-demo.netlify.app/"><img src="assets/afterhours.jpg" width="100%" alt="Open Afterhours live demo"></a><br><strong>Afterhours</strong><br>Open a collection of letters written for different moments and moods.<br><br><a href="https://shoaib-afterhours-demo.netlify.app/"><strong>Live demo ↗</strong></a></td>
+</tr>
+</table>
 
-#### Have something in mind?
+## Personalized gifts
 
-A first website for your business, a refresh, or a surprise for someone special—share the idea and we can work out the pages, features and a clear scope together.
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://shoaib-birthday-demo.netlify.app/"><img src="assets/birthday.jpg" width="100%" alt="Open Birthday Atelier live demo"></a><br><strong>Birthday Atelier</strong><br>Unwrap a birthday surprise with photos and animated wishes.<br><br><a href="https://shoaib-birthday-demo.netlify.app/"><strong>Live demo ↗</strong></a></td>
+<td width="33%" valign="top"><a href="https://shoaib-anniversary-demo.netlify.app/"><img src="assets/anniversary.jpg" width="100%" alt="Open Anniversary Atelier live demo"></a><br><strong>Anniversary Atelier</strong><br>Relive an anniversary through photos and personal messages.<br><br><a href="https://shoaib-anniversary-demo.netlify.app/"><strong>Live demo ↗</strong></a></td>
+<td width="33%" valign="top"><a href="https://shoaib-flowers-demo.netlify.app/"><img src="assets/flowers.jpg" width="100%" alt="Open The Flower Atelier live demo"></a><br><strong>The Flower Atelier</strong><br>Send a blooming digital bouquet with a personal note.<br><br><a href="https://shoaib-flowers-demo.netlify.app/"><strong>Live demo ↗</strong></a></td>
+</tr>
+</table>
 
-**[Start a conversation](https://shoaib-akhtar-webstudio.netlify.app/#contact)**
+## Tools I use
 
----
+React · TypeScript · JavaScript · HTML · CSS · Python · FastAPI · Flask · PostgreSQL · Cloudflare Workers · Git
 
-**Shoaib Akhtar** · Design with intention. Develop with care.
+**[Work with Shoaib Akhtar](https://shoaib-akhtar-webstudio.netlify.app/#contact)**
