@@ -11,7 +11,7 @@ Select any screenshot to open the live project.
 <table>
 <tr>
 <td width="50%" valign="top"><a href="https://saath-listen.ahaankhan5425.workers.dev/"><img src="assets/saath.jpg" width="100%" alt="SAATH in Midnight mode with My Rooms and synced listening"></a><br><strong>SAATH</strong><br>Listen to YouTube in sync with a friend. My Rooms lets you keep up to six private rooms for two, each with its own chat, playlist, memories and monthly Wrapped.<br><br><a href="https://saath-listen.ahaankhan5425.workers.dev/"><strong>Live demo ↗</strong></a></td>
-<td width="50%" valign="top"><a href="https://shoaib-akhtar-webstudio.netlify.app/"><img src="assets/portfolio.jpg" width="100%" alt="Shoaib Akhtar Studio featuring desktop and mobile previews of ROUGE"></a><br><strong>Shoaib Akhtar Studio</strong><br>Explore 11 live demos and compare website packages. Use the project planner to choose pages and features, then send a two-step enquiry based on your favourite demo.<br><br><a href="https://shoaib-akhtar-webstudio.netlify.app/"><strong>Live demo ↗</strong></a></td>
+<td width="50%" valign="top"><a href="https://shoaib-akhtar-webstudio.netlify.app/"><img src="assets/portfolio.jpg" width="100%" alt="Shoaib Akhtar Studio featuring desktop and mobile previews of ROUGE"></a><br><strong>Shoaib Akhtar Studio</strong><br>Explore live demos and compare website packages. Use the project planner to choose pages and features, then send a two-step enquiry based on your favourite demo.<br><br><a href="https://shoaib-akhtar-webstudio.netlify.app/"><strong>Live demo ↗</strong></a></td>
 </tr>
 </table>
 
@@ -46,6 +46,7 @@ Select any screenshot to open the live project.
 <td width="33%" valign="top"><a href="https://shoaib-anniversary-demo.netlify.app/"><img src="assets/anniversary.jpg" width="100%" alt="Open Anniversary Atelier live demo"></a><br><strong>Anniversary Atelier</strong><br>Relive an anniversary through photos and personal messages.<br><br><a href="https://shoaib-anniversary-demo.netlify.app/"><strong>Live demo ↗</strong></a></td>
 <td width="33%" valign="top"><a href="https://shoaib-flowers-demo.netlify.app/"><img src="assets/flowers.jpg" width="100%" alt="Open The Flower Atelier live demo"></a><br><strong>The Flower Atelier</strong><br>Send a blooming digital bouquet with a personal note.<br><br><a href="https://shoaib-flowers-demo.netlify.app/"><strong>Live demo ↗</strong></a></td>
 </tr>
+<tr><td colspan="3" align="center"><a href="https://shoaib-sorry-department.ahaankhan5425.workers.dev/"><img width="72%" src="assets/sorry-department.jpg" alt="The Sorry Department case file with a vintage typewriter and sealed envelope"></a><br><strong>The Sorry Department</strong><br>Open Case 143, read a handwritten apology and choose a verdict. Each ending comes with a printable keepsake.<br><br><a href="https://shoaib-sorry-department.ahaankhan5425.workers.dev/"><strong>Live demo ↗</strong></a></td></tr>
 </table>
 
 ## Tools I use
