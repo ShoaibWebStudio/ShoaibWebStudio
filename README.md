@@ -10,8 +10,8 @@ Select any screenshot to open the live project.
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="https://saath-listen.ahaankhan5425.workers.dev/"><img src="assets/saath.jpg" width="100%" alt="Open SAATH live demo"></a><br><strong>SAATH</strong><br>Listen to YouTube in sync, chat in a private room and revisit your shared music memories.<br><br><a href="https://saath-listen.ahaankhan5425.workers.dev/"><strong>Live demo ↗</strong></a></td>
-<td width="50%" valign="top"><a href="https://shoaib-akhtar-webstudio.netlify.app/"><img src="assets/portfolio.jpg" width="100%" alt="Open Shoaib Akhtar Studio live demo"></a><br><strong>Shoaib Akhtar Studio</strong><br>Explore my work, compare website packages and send a project enquiry.<br><br><a href="https://shoaib-akhtar-webstudio.netlify.app/"><strong>Live demo ↗</strong></a></td>
+<td width="50%" valign="top"><a href="https://saath-listen.ahaankhan5425.workers.dev/"><img src="assets/saath.jpg" width="100%" alt="SAATH in Midnight mode with My Rooms and synced listening"></a><br><strong>SAATH</strong><br>Listen to YouTube in sync with a friend. My Rooms lets you keep up to six private rooms for two, each with its own chat, playlist, memories and monthly Wrapped.<br><br><a href="https://saath-listen.ahaankhan5425.workers.dev/"><strong>Live demo ↗</strong></a></td>
+<td width="50%" valign="top"><a href="https://shoaib-akhtar-webstudio.netlify.app/"><img src="assets/portfolio.jpg" width="100%" alt="Shoaib Akhtar Studio featuring desktop and mobile previews of ROUGE"></a><br><strong>Shoaib Akhtar Studio</strong><br>Explore 11 live demos and compare website packages. Use the project planner to choose pages and features, then send a two-step enquiry based on your favourite demo.<br><br><a href="https://shoaib-akhtar-webstudio.netlify.app/"><strong>Live demo ↗</strong></a></td>
 </tr>
 </table>
 
