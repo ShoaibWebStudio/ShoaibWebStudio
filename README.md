@@ -23,6 +23,7 @@ Select any screenshot to open the live project.
 <td width="33%" valign="top"><a href="https://shoaib-restaurant-demo.netlify.app/"><img src="assets/restaurant.jpg" width="100%" alt="Open Ember &amp; Grain live demo"></a><br><strong>Ember &amp; Grain</strong><br>Explore a wood-fired menu and take a look inside the restaurant.<br><br><a href="https://shoaib-restaurant-demo.netlify.app/"><strong>Live demo ↗</strong></a></td>
 <td width="33%" valign="top"><a href="https://shoaib-architecture-demo.netlify.app/"><img src="assets/architecture.jpg" width="100%" alt="Open FORMA Spatial Studio live demo"></a><br><strong>FORMA Spatial Studio</strong><br>Walk through interiors room by room in an interactive gallery.<br><br><a href="https://shoaib-architecture-demo.netlify.app/"><strong>Live demo ↗</strong></a></td>
 </tr>
+<tr><td colspan="3" align="center"><a href="https://shoaib-scent-studio.ahaankhan5425.workers.dev/"><img width="72%" src="assets/scent-studio.jpg" alt="Scent Studio Oud Noir fragrance in amber glass with saffron and oud"></a><br><strong>Scent Studio</strong><br>Compare twelve perfumes, find a match with a short quiz and personalise a bottle before sharing a WhatsApp enquiry.<br><br><a href="https://shoaib-scent-studio.ahaankhan5425.workers.dev/"><strong>Live demo ↗</strong></a></td></tr>
 </table>
 
 ## Shared experiences
